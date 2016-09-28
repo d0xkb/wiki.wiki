@@ -5,9 +5,9 @@
 
 ##### BY MODIFICATION DATE
 `find . -mtime +0` # find files modified greater than 24 hours ago  
-`find . -mtime 0` # find files modified between now and 1 day ago 
-`find . -mtime -1` # find files modified less than 1 day ago 
-`find . -mtime 1` # find files modified between 24 and 48 hours ago  
+`find . -mtime 0` # find files modified between now and 1 day ago   
+`find . -mtime -1` # find files modified less than 1 day ago   
+`find . -mtime 1` # find files modified between 24 and 48 hours ago   
 `find . -mtime +1` # find files modified more than 48 hours ago
 
 ##### BY TYPE
